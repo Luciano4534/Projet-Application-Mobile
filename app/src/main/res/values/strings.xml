@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KAJIO</string>
+    <string name="hint_nom">Nom complet</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="hint_confirm_password">Confirmer le mot de passe</string>
+    <string name="login_title">Connexion</string>
+    <string name="login_button">Se connecter</string>
+    <string name="login_register_link">Pas encore de compte ? Inscrivez-vous</string>
+    <string name="register_title">Inscription</string>
+    <string name="register_button">Créer un compte</string>
+    <string name="register_login_link">Déjà un compte ? Connectez-vous</string>
+    <string name="error_nom">Le nom doit contenir au moins 2 caractères.</string>
+    <string name="error_email">Adresse e-mail invalide.</string>
+    <string name="error_password">Le mot de passe doit contenir au moins 6 caractères.</string>
+    <string name="error_confirm_password">Les mots de passe ne correspondent pas.</string>
+    <string name="error_network">Aucune connexion réseau disponible.</string>
+    <string name="profile_title">Profil</string>
+    <string name="profile_logout">Se déconnecter</string>
+    <string name="profile_not_connected">Non connecté</string>
+    <string name="profile_welcome">Bonjour, %1$s</string>
+    <string name="history_title">Historique des dépenses</string>
+    <string name="filter_all">Toutes les catégories</string>
+    <string name="filter_from">Du : --</string>
+    <string name="filter_to">Au : --</string>
+    <string name="empty_expenses">Aucune dépense pour cette période.</string>
+    <string name="detail_title">Détail de la dépense</string>
+    <string name="detail_receipt">Reçu de la dépense</string>
+    <string name="detail_edit">Modifier</string>
+    <string name="detail_delete">Supprimer</string>
+    <string name="delete_confirm_title">Supprimer la dépense ?</string>
+    <string name="delete_confirm_message">Cette action est irréversible.</string>
+    <string name="delete_confirm_yes">Supprimer</string>
+    <string name="delete_confirm_no">Annuler</string>
+    <string name="error_load">Impossible de charger les dépenses.</string>
+    <string name="error_delete">Impossible de supprimer la dépense.</string>
+    <string name="expense_deleted">Dépense supprimée.</string>
+</resources>
