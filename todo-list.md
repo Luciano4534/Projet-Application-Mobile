@@ -8,7 +8,7 @@
 
 ---
 
-## Partie A — Luciano 
+## Partie A — 
 
 ### A1. Fondations, configuration et navigation 
 
@@ -46,7 +46,7 @@
 
 ---
 
-## Point de passage — validation avant que Ismael commence
+## Point de passage — validation 
 
 - [x] Partie A entièrement compilée : `./gradlew assembleDebug` sans erreur (JDK 17, Linux) ; `./gradlew lintDebug` sans erreur (warnings restants à corriger en B4).
 - [ ] Authentification Firebase réellement testée sur le Mi 11.
@@ -57,7 +57,7 @@
 
 ---
 
-## Partie B — Ismael
+## Partie B 
 
 ### B1. Module 3 — Formulaire avec upload d'image
 
@@ -84,7 +84,7 @@
 - [ ] Déployer : `firebase deploy --only functions,firestore:rules,storage`.
 - [ ] Tester réellement les deux notifications sur le Mi 11 ; ne pas cocher cette section si le déploiement n'a pas été fait.
 
-### B4. Finalisation et livraison
+### B4. Finalisation et livraison 
 
 - [ ] `.\gradlew lintDebug` puis correction des avertissements.
 - [ ] `.\gradlew assembleDebug` et installation : `adb install -r app\build\outputs\apk\debug\app-debug.apk`.
@@ -92,7 +92,7 @@
 - [ ] Générer un APK release signé avec un keystore stocké hors du dépôt.
 - [ ] Vérification finale des quatre consignes du TP : login Firebase, liste et fiche, formulaire avec upload d'image, notifications et backend Firebase.
 
----
+--- 
 
 ## Commandes utiles (Windows PowerShell, depuis la racine du projet)
 
