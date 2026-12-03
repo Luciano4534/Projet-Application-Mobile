@@ -2,6 +2,7 @@
   <ion-page>
     <ion-content class="ion-padding">
       <div class="auth-wrap">
+        <img src="/logo.svg" class="brand-logo" alt="KAJIO" />
         <h1>Créer un compte</h1>
         <ion-item><ion-input v-model="nom" label="Nom" label-placement="stacked" /></ion-item>
         <ion-item><ion-input v-model="email" label="E-mail" label-placement="stacked" type="email" /></ion-item>
@@ -43,7 +44,8 @@ const onRegister = async () => {
 
 <style scoped>
 .auth-wrap { max-width: 420px; margin: 8vh auto 0; }
-h1 { color: var(--ion-color-primary); font-weight: 700; }
+.brand-logo { width: 72px; height: 72px; display: block; margin: 0 auto 12px; border-radius: 18px; }
+h1 { color: var(--ion-color-primary); font-weight: 700; text-align: center; }
 .err { margin: 8px 0; font-size: 0.9rem; }
 ion-button { margin-top: 16px; }
 </style>

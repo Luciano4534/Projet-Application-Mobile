@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from '@ionic/vue-router';
 import type { RouteRecordRaw, NavigationGuardNext, RouteLocationNormalized } from 'vue-router';
-import { auth } from '@/services/firebase';
+import { auth, firebaseConfigured } from '@/services/firebase';
 import { onAuthStateChanged } from 'firebase/auth';
 
 import LoginView from '@/views/auth/LoginView.vue';
@@ -46,6 +46,7 @@ const getCurrentUser = () =>
   });
 
 router.beforeEach(async (to: RouteLocationNormalized, _from: RouteLocationNormalized, next: NavigationGuardNext) => {
+  if (!firebaseConfigured) return next();
   const user = await getCurrentUser();
   if (to.meta.requiresAuth && !user) return next('/login');
   if (to.meta.public && user) return next('/tabs/dashboard');

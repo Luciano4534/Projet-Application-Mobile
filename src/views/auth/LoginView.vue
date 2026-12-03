@@ -2,6 +2,7 @@
   <ion-page>
     <ion-content class="ion-padding">
       <div class="auth-wrap">
+        <img src="/logo.svg" class="brand-logo" alt="KAJIO" />
         <h1>KAJIO</h1>
         <p>Connectez-vous pour gérer vos dépenses</p>
         <ion-item>
@@ -50,7 +51,8 @@ const onLogin = async () => {
 
 <style scoped>
 .auth-wrap { max-width: 420px; margin: 12vh auto 0; }
-h1 { color: var(--ion-color-primary); font-weight: 700; margin-bottom: 0; }
+.brand-logo { width: 72px; height: 72px; display: block; margin: 0 auto 12px; border-radius: 18px; }
+h1 { color: var(--ion-color-primary); font-weight: 700; margin-bottom: 0; text-align: center; }
 .err { margin: 8px 0; font-size: 0.9rem; }
 ion-button { margin-top: 16px; }
 </style>
